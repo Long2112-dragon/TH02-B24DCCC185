@@ -1,0 +1,22 @@
+.bai1-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.bai1-container input {
+  padding: 8px;
+  margin-right: 10px;
+}
+
+.bai1-container button {
+  padding: 8px 12px;
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+.weather-info {
+  margin-top: 20px;
+  font-weight: bold;
+}

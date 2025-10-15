@@ -1,0 +1,18 @@
+.bai2-container {
+  text-align: center;
+}
+
+.bai2-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.bai2-container li {
+  margin: 8px 0;
+}
+
+.student-detail {
+  text-align: center;
+  margin-top: 20px;
+}
+
